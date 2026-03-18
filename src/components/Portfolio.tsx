@@ -1,9 +1,9 @@
-import image1 from 'figma:asset/590120ca063b80a636ef786b0f509f2343aab945.png';
-import image2 from 'figma:asset/d749ca4e4b38bb142869ff885e4e6ee1e15e6cb9.png';
-import image3 from 'figma:asset/958c91aec5de156a5579b889507b72e6a059dce8.png';
-import image4 from 'figma:asset/96dd4ca1ba74260424023e97a11b5c4151f3f9ec.png';
+import image1 from '../assets/image1.png';
+import image2 from '../assets/image2.png';
+import image3 from '../assets/image3.png';
+import image4 from '../assets/image4.png';
 import image5 from 'figma:asset/131d8ccc318918be3b95e534277e6c7847e3d495.png';
-import image6 from 'figma:asset/3d1384bbb8707861d94dbe59a7d9b767d2c4bd4a.png';
+import image6 from '../assets/image6.png';
 
 const portfolioImages = [
   {

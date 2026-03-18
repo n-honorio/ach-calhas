@@ -1,5 +1,5 @@
 import { MessageCircle } from 'lucide-react';
-import heroImage from 'figma:asset/6e7aee2b7b01c9d760ff2bc0ad3626633b3a150b.png';
+import heroImage from '../assets/heroImage.png';
 
 export function Hero() {
   const handleWhatsAppClick = () => {
