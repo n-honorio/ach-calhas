@@ -2,7 +2,7 @@ import image1 from '../assets/image1.png';
 import image2 from '../assets/image2.png';
 import image3 from '../assets/image3.png';
 import image4 from '../assets/image4.png';
-import image5 from 'figma:asset/131d8ccc318918be3b95e534277e6c7847e3d495.png';
+import image5 from '../assets/image5.png';
 import image6 from '../assets/image6.png';
 
 const portfolioImages = [
